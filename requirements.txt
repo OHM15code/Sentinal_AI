@@ -1,0 +1,22 @@
+# PyTorch CUDA index URL (enables GPU support on Windows/Linux with NVIDIA GPUs)
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Core Data Processing & Machine Learning
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+
+# Deep Learning & NLP
+torch
+torchvision
+transformers
+
+# Visualization & Evaluation
+matplotlib
+seaborn
+
+# Utilities & Notebook Environment
+tqdm
+ipykernel
